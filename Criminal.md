@@ -21,3 +21,13 @@ in addition to those skill Advancement options
 presented by the Fatemaster. 
 
 ![](http://i.imgur.com/APD6Ybn.png)
+
+## Class Talents
+
+### Competitive Edge
+
+The character is able to make good guesses, relying
+on his instincts. This character gains the following
+Trigger on all Expertise skill Duels:
+
+**Mask** Fortunate: After resolving, draw a Twist card.
