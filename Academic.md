@@ -17,3 +17,12 @@ in addition to those skill Advancement options
 presented by the Fatemaster
 
 ![](http://i.imgur.com/CNBZvOr.png)
+
+## Class Talents
+
+### Student of Knowledge
+
+This character has frequent flashes of brilliant insight.
+He gains the following Trigger on all Academics skill
+Duels:
+t Insight: After resolving, draw a card.
