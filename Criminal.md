@@ -20,4 +20,4 @@ on this Pursuit may advance in any Expertise skill
 in addition to those skill Advancement options
 presented by the Fatemaster. 
 
-![](http://i.imgur.com/CNBZvOr.png)
+![](http://i.imgur.com/APD6Ybn.png)
