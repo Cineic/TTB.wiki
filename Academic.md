@@ -16,4 +16,4 @@ on this Pursuit may advance in any Academic skill
 in addition to those skill Advancement options
 presented by the Fatemaster
 
-![](http://imgur.com/CNBZvOr)
+![](http://i.imgur.com/CNBZvOr.png)
