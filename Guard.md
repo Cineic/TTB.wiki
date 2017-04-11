@@ -7,12 +7,12 @@ sought after as a resilient and tough combatant who
 can equally defend a crate of Soulstones or the
 Governor General, himself.
 
-###Gear
+### Gear
 
 A Guard begins the game with any melee
 weapon and armor of a combined value of up to 25§.
 
-###Now you are pissing me off
+### Now you are pissing me off
 
 When this character fails a Close Combat
 duel during dramatic time he may draw
