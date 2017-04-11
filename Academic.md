@@ -24,6 +24,6 @@ presented by the Fatemaster
 
 This character has frequent flashes of brilliant insight.
 He gains the following Trigger on all Academics skill
-Duels 
+Duels: **Tomes** 
 
 Insight: After resolving, draw a card.
