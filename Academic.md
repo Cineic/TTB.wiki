@@ -1,14 +1,14 @@
-##**Academic**
+## Academic
 
 
 Academics are valued for the knowledge they possess and can contribute. They tend to have heightened familiarity with Malifaux culture and architecture, providing essential information to help navigate those lost constructs and find both information and items of value or power.
 
-###**Gear**
+### Gear
 
 An Academic begins the game with a non-magical
 skill toolkit
 
-###**Avid Student**
+### Avid Student
 
 Whenever this character fails an Academic duel he
 may draw a card. During the Epilogue, a character
