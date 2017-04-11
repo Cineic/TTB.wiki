@@ -36,3 +36,12 @@ important a new discovery is. The character gains the
 following Trigger on all Academic skills:
 
 **Tomes**: Gain 2 additional Margins of Success.
+
+### Rational Mind
+
+A calm and clear head allows the character to avoid
+manipulation through illusion or deceit. Whenever
+the character must make a Challenge Flip to resist
+an act of manipulation (such as terror, mind control,
+or intimidation) the character may use his choice of
+Cunning or Intellect instead of the normal Aspect.
