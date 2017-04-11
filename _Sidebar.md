@@ -7,3 +7,6 @@
 * [Drudge](https://github.com/Cineic/TTB/wiki/Drudge)
 * [Graverobber](https://github.com/Cineic/TTB/wiki/Graverobber)
 * [Guard](https://github.com/Cineic/TTB/wiki/Guard)
+* [Gunfighter](https://github.com/Cineic/TTB/wiki/Gunfighter)
+* [Mercenary](https://github.com/Cineic/TTB/wiki/Mercenary)
+* [Overseer](https://github.com/Cineic/TTB/wiki/Overseer)
