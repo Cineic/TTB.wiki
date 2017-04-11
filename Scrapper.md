@@ -1,4 +1,4 @@
-# Scrabber
+# Scrapper
 
 A Scrapper is a man who is willing to cause bodily
 harm, and isn’t afraid of being up close when he does
