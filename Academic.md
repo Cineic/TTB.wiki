@@ -54,3 +54,19 @@ a single Academic skill, the maximum rating for this
 skill is 6 (instead of 5).
 A character may have the Great Thinker Talent multiple
 times, but each time a different skill must be chosen. 
+
+### Applied Learning
+
+Knowledge must be applied to have use, and the
+character has learned some tricks for using a skill in new
+ways. Choose an Academic skill as well as a secondary
+skill. Whenever the character makes a skill Challenge
+with the secondary skill, he may exchange the chosen
+Academic skill rating for the Aspect rating used.
+A character may have the Applied Learning Talent
+multiple times, but each time a new combination of
+Academic skill and secondary skill must be chosen.
+Note: The combination of skills selected must be
+approved by the Fatemaster, as some Fatemasters may
+not feel that certain combinations (such as Literacy
+and Dodge) make logical sense in their campaign.
