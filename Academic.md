@@ -45,3 +45,12 @@ the character must make a Challenge Flip to resist
 an act of manipulation (such as terror, mind control,
 or intimidation) the character may use his choice of
 Cunning or Intellect instead of the normal Aspect.
+
+### Great Thinker
+
+As one of the greatest minds in Academia, the
+character is paralleled by few within his field. Choose
+a single Academic skill, the maximum rating for this
+skill is 6 (instead of 5).
+A character may have the Great Thinker Talent multiple
+times, but each time a different skill must be chosen. 
