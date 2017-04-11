@@ -1,4 +1,4 @@
-**Criminal**
+# Criminal
 
 This character represents those who want to make easy
 Guild Scrip. They do not obey society’s laws, choosing
@@ -7,12 +7,12 @@ locked doors and won’t hesitate to kick one in. This
 character does whatever it takes to get what he or she
 wants, regardless of legality.
 
-**Gear**
+### Gear
 
 A Criminal begins the game with a non-magical skill
 toolkit
 
-**Opportunist**
+### Opportunist
 
 Whenever this character fails an Expertise duel he
 may draw a card. During the Epilogue, a character
