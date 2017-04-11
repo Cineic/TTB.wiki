@@ -10,3 +10,8 @@
 * [Gunfighter](https://github.com/Cineic/TTB/wiki/Gunfighter)
 * [Mercenary](https://github.com/Cineic/TTB/wiki/Mercenary)
 * [Overseer](https://github.com/Cineic/TTB/wiki/Overseer)
+* [Performer](https://github.com/Cineic/TTB/wiki/Performer)
+* [Pioneer](https://github.com/Cineic/TTB/wiki/Pioneer)
+* [Scrapper](https://github.com/Cineic/TTB/wiki/Scrapper)
+* [Tinker](https://github.com/Cineic/TTB/wiki/Tinker)
+* [Wastrel](https://github.com/Cineic/TTB/wiki/Wastrel)
