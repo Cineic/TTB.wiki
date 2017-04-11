@@ -64,3 +64,13 @@ gain + to the Challenge Flip and Damage Flip when
 he attacks before any other character acts during
 Dramatic Time. A character may have this Talent
 more than once, gaining a + each time.
+
+### Master of Misdirection
+
+Some characters are better at working with a group
+than most. When this character succeeds on a (1)
+Trick Challenge, anyone attacking the target gains
++, instead of just the acting character. As well, this
+character gains + to defend against attacks that
+anyone makes while they are suffering from the
+effects of the Trick, even someone else’s Trick.
