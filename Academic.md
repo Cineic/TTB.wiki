@@ -72,3 +72,14 @@ Academic skill and secondary skill must be chosen.
 approved by the Fatemaster, as some Fatemasters may
 not feel that certain combinations (such as Literacy
 and Dodge) make logical sense in their campaign.
+
+### Sum of All Knowledge
+
+Capable of great leaps of logic, the character is able
+to translate knowledge in one field into many others.
+Whenever the character must make a Cunning or
+Intellect based Challenge Flip, he may add an additional
+bonus equal to half of any one Academic skill rating
+(rounding down) to his Initial Acting value. The
+Academics skill used must have the same Associated
+Aspect as the Challenge Flip to be modified
