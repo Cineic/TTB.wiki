@@ -15,3 +15,4 @@
 * [Tinker](https://github.com/Cineic/TTB/wiki/Tinker)
 * [Wastrel](https://github.com/Cineic/TTB/wiki/Wastrel)
 ## [General Talents](https://github.com/Cineic/TTB/wiki/General-Talents)
+## [Skills](https://github.com/Cineic/TTB/wiki/Skills)
