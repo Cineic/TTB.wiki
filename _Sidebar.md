@@ -1,4 +1,4 @@
-[Home](https://github.com/Cineic/TTB/wiki/TTB-Wiki)
+## [Rules for Duels](https://github.com/Cineic/TTB/wiki/TTB-Wiki)
 
 ## [Pursuits](https://github.com/Cineic/TTB/wiki/Pursuits)
 * [Academic](https://github.com/Cineic/TTB/wiki/Academic)
