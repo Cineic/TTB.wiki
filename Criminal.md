@@ -1,10 +1,9 @@
 # Criminal
 
-This character represents those who want to make easy
+Criminal represents those who want to make easy
 Guild Scrip. They do not obey society’s laws, choosing
-their own code or none at all. This character can open
-locked doors and won’t hesitate to kick one in. This
-character does whatever it takes to get what he or she
+their own code or none at all. Criminal can open
+locked doors and won’t hesitate to kick one in. Criminal does whatever it takes to get what he or she
 wants, regardless of legality.
 
 ### Gear
