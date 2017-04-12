@@ -25,7 +25,7 @@ Requirement: Tenacity -1 or lower.
 
 When the going gets tough, it’s probably better that this
 character goes the other way! This character’s Charge
-becomes “[—]” but he gains a +2 to his Walk.
+becomes “[-]” but he gains a +2 to his Walk.
 
 ## Blissful Ignorance
 Requirement: Cunning -1 or lower.
