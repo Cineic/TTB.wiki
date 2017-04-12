@@ -37,7 +37,7 @@ he gains the following Trigger on all Resilience
 and Tenacity Duels (but not Defense or Willpower
 Duels):
 
-**Ram** Recuperate: After resolving, heal 1 damage.
+**[Ram]** Recuperate: After resolving, heal 1 damage.
 
 ### Steady Pace
 Efforts that proceed at a reliable speed are, for this
