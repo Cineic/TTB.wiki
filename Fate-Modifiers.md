@@ -51,3 +51,12 @@ discards any other Flipped Cards. If the lowest value
 is tied between two cards, the Fatemaster chooses
 which card the player must keep. The Fated cannot
 Cheat Fate on a Duel that has one or more [-].
+
+### Jokers and Fate Modifiers
+Whenever the Black Joker is Flipped in a Duel, it must
+be used. Even if the Duel had one or more [+], and
+even if the Red Joker is Flipped.
+
+If the Red Joker is part of a negative modifier Flip, it
+may be still be used, even though it is not the lowest
+value card.
