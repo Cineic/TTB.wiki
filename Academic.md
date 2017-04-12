@@ -26,7 +26,7 @@ This character has frequent flashes of brilliant insight.
 He gains the following Trigger on all Academics skill
 Duels: 
 
-**Tomes** Insight: After resolving, draw a card.
+**[Tomes]** Insight: After resolving, draw a card.
 
 ### Eureka Moment
 
@@ -35,7 +35,7 @@ those with the intellectual prowess to realize how
 important a new discovery is. The character gains the
 following Trigger on all Academic skills:
 
-**Tomes**: Gain 2 additional Margins of Success.
+**[Tomes]**: Gain 2 additional Margins of Success.
 
 ### Rational Mind
 
