@@ -39,7 +39,7 @@ fate when he adopts a defensive posture. When this
 character takes a Defensive Stance Action, he does
 not have to discard a Twist Card.
 In addition, when this character takes a Defensive
-Stance Action, all friendly characters also gain +1 card to
+Stance Action, all friendly characters also gain [+] to
 Defense Challenges while they remain within 2 yards
 of him.
 
@@ -50,11 +50,11 @@ Control Hand after an attack hits a target character
 (friendly or not) within 2 yards, but before damage is
 dealt. This character moves to a position in front of
 the target character. This character takes the hit for
-the target character and Damage Flip suffers - .
+the target character and Damage Flip suffers [-] .
 
 ### Hard To Wound
 This rugged character can resist damage better than
-most. This character imposes a -1 card to any Damage
+most. This character imposes a [-] to any Damage
 Flip made against him. A character may have this
 Talent up to two times, and the effects stack.
 
