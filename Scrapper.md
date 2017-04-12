@@ -58,3 +58,18 @@ translates into social situations as well. This character
 gains [+] to any attempt to resist intimidation or
 deception. In addition, this character gains a
 [+] to all Initiative Flips.
+
+### Wicked
+Every opening is a chance to hurt
+an opponent, and this character
+isn’t going to hesitate to take the
+shot. When this character makes a
+disengaging strike, he deals damage
+with his weapon, in addition to
+stopping the target’s movement.
+
+### Melee Expert
+When this character decides to cut down an opponent, he
+is incredibly efficient at the task. This character generates
+an additional AP on its turn, which must be used to make a
+strike with a Melee weapon.
