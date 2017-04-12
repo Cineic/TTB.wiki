@@ -29,7 +29,7 @@ The character is able to make good guesses, relying
 on his instincts. This character gains the following
 Trigger on all Expertise skill Duels:
 
-**Masks** Fortunate: After resolving, draw a Twist card.
+**[Masks]** Fortunate: After resolving, draw a Twist card.
 
 ### Improvise
 
