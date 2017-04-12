@@ -27,3 +27,16 @@ in any Ranged Combat skill in addition to those skill
 Advancement options presented by the Fatemaster.
 
 ![](http://i.imgur.com/SPsl0g1.png)
+
+## Class Feats
+
+### Speed Loading
+The most professional of combatants understand that
+running out of bullets can be a death sentence, and
+this character has taken steps to ensure that this rarely
+happens to him. Choose a type of firearm skill (Long
+Arms, Pistols, Shotguns, or Heavy Weapons). The
+character gains the following Trigger on any attack
+Action with that type of weapon.
+
+**[Rams]**: Reload this weapon if its Reload AP cost is 2 or lower.
