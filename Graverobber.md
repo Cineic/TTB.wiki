@@ -32,13 +32,13 @@ by the Fatemaster.
 ### Morbid Thoughts
 This is a character who is constantly dwelling on
 death and its power, making some magic much easier
-to cast. This character removes a single **Crows** from the
+to cast. This character removes a single [**Crows**] from the
 TN of any Spell he casts
 
 ### Deathly Pallor
 Time spent among the dead (or undead) has given
 this character an unmistakable aura of the grave. The
-character gains + to any challenge to Intimidate or
+character gains [+] to any challenge to Intimidate or
 strike fear (including Spells). 
 
 ### Mastered Immuto
