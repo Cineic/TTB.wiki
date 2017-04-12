@@ -30,7 +30,7 @@ The character has learned to grimly shield himself
 from attacks. This character gains the following Trigger
 on all Defense Duels:
 
-**Masks** Just a Glance: When suffering damage, reduce the
+[**Masks**] Just a Glance: When suffering damage, reduce the
 amount of damage suffered by 1, to a minimum of 1.
 
 ### Inevitable Defense
