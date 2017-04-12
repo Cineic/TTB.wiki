@@ -27,7 +27,7 @@ by the Fatemaster.
 
 ![](http://i.imgur.com/RvvsHNJ.png)
 
-## Class Feats
+## Class Talents
 
 ### Morbid Thoughts
 This is a character who is constantly dwelling on
