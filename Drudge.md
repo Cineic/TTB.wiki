@@ -42,20 +42,20 @@ Duels):
 Efforts that proceed at a reliable speed are, for this
 character, far more efficient than sudden bursts of
 energy. During an Ongoing Challenge, if the character
-succeeds at a Challenge Flip he gains a + to the next
+succeeds at a Challenge Flip he gains a [+] to the next
 Challenge Flip.
 A character may have this Talent up to three times,
 and the effects stack.
 
 ### Team Work
 When assisting another character or being assisted, this
-character adds an additional + to the Challenge Flip.
+character adds an additional [+] to the Challenge Flip.
 A character may have this Talent up two times, and the
 effects stack.
 
 ### Slow to Die
 It takes more to really hurt this character than most.
-Critical Effect Flips against this character gain -. A
+Critical Effect Flips against this character gain [-]. A
 character may have this Talent up to three times, and
 the effects stack.
 
