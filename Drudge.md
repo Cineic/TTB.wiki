@@ -36,6 +36,7 @@ pass any Unconsciousness Challenge. In addition,
 he gains the following Trigger on all Resilience
 and Tenacity Duels (but not Defense or Willpower
 Duels):
+
 **Ram** Recuperate: After resolving, heal 1 damage.
 
 ### Steady Pace
