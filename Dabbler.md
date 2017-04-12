@@ -43,7 +43,7 @@ Repeated use has given the character an affinity with
 a particular Spell component. Choose a specific
 Immuto or Magia. All Challenge Flips to cast Spells or
 resist Spells that contain the chosen Genus, Immuto,
-or Magia gain +.
+or Magia gain [+].
 
 A character may have the Spell Affinity Talent multiple
 times, but each time a different Genus, Immuto, or
