@@ -1,5 +1,4 @@
 ## [Rules](https://github.com/Cineic/TTB/wiki/TTB-Wiki)
-
 ## [Pursuits](https://github.com/Cineic/TTB/wiki/Pursuits)
 * [Academic](https://github.com/Cineic/TTB/wiki/Academic)
 * [Criminal](https://github.com/Cineic/TTB/wiki/Criminal)
@@ -15,3 +14,4 @@
 * [Scrapper](https://github.com/Cineic/TTB/wiki/Scrapper)
 * [Tinker](https://github.com/Cineic/TTB/wiki/Tinker)
 * [Wastrel](https://github.com/Cineic/TTB/wiki/Wastrel)
+## [General Talents](https://github.com/Cineic/TTB/wiki/General-Talents)
