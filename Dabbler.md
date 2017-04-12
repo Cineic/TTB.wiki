@@ -28,7 +28,7 @@ Fatemaster.
 ### Arcane Musings
 Part of the character’s mind is constantly considering
 arcane Aspects of the world, preparing his mind to
-work wonders. This character removes a single **tome**
+work wonders. This character removes a single **[Tomes]**
 from the TN of any Spell he casts
 
 ### Mastered Immuto
