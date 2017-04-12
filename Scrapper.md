@@ -23,3 +23,38 @@ Advancement options presented by the
 Fatemaster. 
 
 ![](http://i.imgur.com/RoIPUsg.png)
+
+## Class Talents
+
+### Close the Gap
+This character isn’t afraid to charge into combat, and
+knows how to press this instinct for an advantage.
+When this character declares a Charge Action he
+may draw a Twist card.
+
+### Flurry
+When it comes to making rapid attacks with a weapon
+in hand, this character does so efficiently, and likely
+brutally. Choose a Close Combat skill. This character
+has access to the following attack Action with the
+chosen skill:
+
+(2) Flurry: The character may discard a Twist Card to
+take three 1 AP strikes with a Melee weapon using the
+chosen skill against a single target.
+
+A character may have this Talent multiple times, each
+time he must choose a different Close Combat skill.
+
+### Recovery
+Scrapes and cuts mean little to this character, and he can
+heal quickly from injury. This character gains [+] to all
+Healing Flips he makes. A character may take this Talent
+more than once, and its effects stack.
+
+### Watch Them All
+This characters ability to watch an opponent in a fight
+translates into social situations as well. This character
+gains [+] to any attempt to resist intimidation or
+deception. In addition, this character gains a
+[+] to all Initiative Flips.
