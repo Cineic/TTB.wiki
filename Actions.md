@@ -126,4 +126,52 @@ a Fated character, but it may not Cheat Fate.
 weapon from its holster or sheathe, arming it
 so that it may be used. 
 
+## Extra Actions 
 
+**Blind attack:** At times, a character might realize that
+he is engaged in combat with an opponent, but must
+rely on non-visual senses to launch an attack. Possible
+reasons might include a character wearing a blindfold,
+magical darkness, or having one's eyes removed by
+a rather rambunctious man-eating teddy bear. Since
+identifying their foe's location is much more difficult,
+the attack suffers [-][-]. This is often granted by the
+Blind condition 
+
+**Called Shot:** Sometimes a character might need to hit a
+particular location on a foe, or strike at an object the
+opponent is carrying. This might be to plunge a room into
+darkness by breaking a light, remove a magical talisman,
+or take control of a much wanted prize. Attempts to
+strike a specific part of the target's body or an object they
+are carrying suffer a +4 penalty to the TN.
+
+**Superior Position:** Often, one opponent in a battle
+may have a significant positional advantage. This is
+common when the Attacker has the higher ground.
+Alternatively, the Defender's back might be to a wall
+or sheer drop. A disadvantaged Defender might even
+be trying to protect a helpless individual or a prized
+asset from the Attacker's swing. In these cases, the
+Attacker's attack Flip receives [+].
+
+**Target in cover:** cover comes in two levels, Soft and
+Hard. 
+
+Soft cover includes things like plants, a tapestry,
+or even a tent. They benefit the Defender by obscuring
+his location, but offer little actual protection against
+the ammunition being used. When a target is in Soft cover, the Attacker suffers [-] to his
+Flip with ranged attacks.
+
+Defenders in Hard cover are crouching behind walls, rocks, trees, or
+even animals. These are objects which both obscure
+the Defenders location and also have the potential to
+mitigate the damage from the weapon used. When a target is in hard
+cover, the Attacker suffers [-] to both his attack and
+Damage Flip with ranged attacks.
+
+**Unstable Platform:** Characters firing from a moving
+platform must be able to compensate for the motion
+relative to their target. The Attacker’s attack Flip
+receives [-].
