@@ -24,10 +24,38 @@ Defensive +1: This character gains [+] when it uses Defense to resist against an
 
 (1) Focus: The character gains the following condition
 until it has resolved an Action other than Focus:
-"Focused +1: This character gains + to its next
+"Focused +1: This character gains [+] to its next
 (non-Focus) Action and any resulting Damage Flip." 
 
 This Action may be taken more than once, and the
-condition stacks (up to a total of +++). Characters
+condition stacks (up to a total of [+][+][+]). Characters
 cannot take this Action outside of Dramatic Time.
+
+(1) Impose: The character draws attention to himself,
+forcing a target to deal with him. The character makes
+an appropriate Social Test (usually Intimidate) against
+a TN of his target's Tenacity + Scrutiny. If successful,
+the target suffers [-] (plus an additional [-] for every
+Margin of Success) to any attack that doesn't include
+the Imposing character as a target.
+
+(1) Trick: The character attempts to use deception
+or misdirection to gain an advantage. The character
+makes an appropriate skill Challenge (such as
+Deceive or Sleight of Hand) against a TN of his
+target's Cunning + Awareness. On a success, the
+acting character gains a [+] to any melee or ranged
+attack Actions and Damage Flips against the target
+until the start of the character's next turn. In addition,
+the character gains a [+] to Defense Flips against the
+target until the start of the next turn.
+
+(#) Reload: Weapons with a Reload listed in their
+weapon profile require that they be reloaded once
+their ammunition capacity is spent. Reload is listed
+as a value for AP. A reload Action may take more AP
+than the character has, in which case they may wish
+to take another Reload Action during their next turn.
+Once enough AP are spent on Reload Actions, the
+weapon is considered reloaded.
 
