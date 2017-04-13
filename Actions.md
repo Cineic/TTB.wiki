@@ -76,4 +76,42 @@ to be in a straight line.
 speed plus his Athletics skill (in yards). This may be in
 any direction and does not need to be in a straight line. 
 
+## Universal General Actions
+**(1 AP) Assist:** The character takes the time to help
+another person with their Action. The acting
+character declares a willing character he will help,
+and an Action that he intends to help with. If the
+willing character attempts that Action during his next
+turn the Challenge Duel gains [+].
+
+**(# AP) Use skill:** The character spends the indicated
+number of Actions declared by the Fatemaster to
+perform a special skill Challenge. This could be part
+of an Ongoing Challenge (deciphering the words to
+a complex incantation) or something much simpler
+(picking a lock). For the most part, Use skill Actions
+are (2) AP Actions, but some may only take 1 AP.
+
+**(1 AP) Evaluate:** The character takes the time to more
+closely examine some Aspect of the current situation.
+This might be an effort to find a means of escape
+or identify a point of weakness. It most commonly
+requires a Notice or Scrutiny Duel.
+
+**(1 AP) Pass:** The character does nothing for this Action
+and adds 1 to his Initiative value.
+
+**(1 AP) Order:** The character gives a command to a single
+subordinate character under his control (such as a
+zombie, elemental, or construct minion). The ordered
+character takes its turn after this character completes
+his turn. The ordered character's turn is controlled by
+this character. If the ordering character is Fated,
+the ordered character Flips challenges as if it were
+a Fated character, but it may not Cheat Fate.
+
+**(1 AP) Ready Weapon:** The character draws a
+weapon from its holster or sheathe, arming it
+so that it may be used. 
+
 
