@@ -175,3 +175,16 @@ Damage Flip with ranged attacks.
 platform must be able to compensate for the motion
 relative to their target. The Attacker’s attack Flip
 receives [-].
+
+**Shooting into Engagements**
+When a character wants to perform a Ranged attack
+Action targeting a character which is engaged with one
+or more friendly characters the target is randomized.
+
+Before determining the Target Number for the
+attack, the player Flips one card for each character
+within a yard of the target character. The character
+with the highest card is the new target of the attack.
+The character can't stop the attack at this point, he is
+already committed, a Fated character could, however,
+still Cheat the attack down!
