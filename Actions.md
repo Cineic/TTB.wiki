@@ -1,5 +1,5 @@
 # Actions
-### Combat General Actions
+## Combat General Actions
 **(2 AP) Charge:** The character targets another character
 that it can see and moves its Charge range directly
 towards the target. This character then takes two
@@ -14,7 +14,7 @@ ranged or melee) he is wielding and performs a single
 attack using that weapon. See page 210 for more
 information on damaging attacks.
 
-### Tactical General Actions
+## Tactical General Actions
 **(# AP) Defensive Stance:** The character may discard a
 card. If the character does so, he gains the following
 condition until the start of its next turn a number
