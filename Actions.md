@@ -59,3 +59,21 @@ to take another Reload Action during their next turn.
 Once enough AP are spent on Reload Actions, the
 weapon is considered reloaded.
 
+## Movement General Actions
+**(1 AP) Drop Prone:** The character drops flat, usually to
+find cover. Prone characters gain [+] to Defense
+challenges against Ranged attacks and [-] to Defense
+challenges against Melee attacks.
+
+**(1 AP) Stand Up:** The character stands back up after
+deliberately going prone or being knocked down.
+
+**(1 AP) Walk:** The character moves up to his Walk speed in
+yards. This may be in any direction and does not need
+to be in a straight line.
+
+**(2 AP) Run:** The character moves up to twice his Walk
+speed plus his Athletics skill (in yards). This may be in
+any direction and does not need to be in a straight line. 
+
+
