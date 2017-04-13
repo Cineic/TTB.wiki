@@ -14,6 +14,18 @@ ranged or melee) he is wielding and performs a single
 attack using that weapon. See page 210 for more
 information on damaging attacks.
 
+**(0 AP) Disengaging strike**: The moment an enemy attempts to leave a character’s
+engagement range by using a Walk action, the threatening character may interrupt the move by
+making a disengaging strike.
+
+A character's engagement range is equal to the longest
+range of the melee weapons that the character is wielding.
+
+To make a disengaging strike the threatening character
+makes a melee strike of their choosing, and if successful
+the moving character's Action ends (instead of any
+damage or other effects being dealt).
+
 ## Tactical General Actions
 **(# AP) Defensive Stance:** The character may discard a
 card. If the character does so, he gains the following
