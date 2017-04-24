@@ -2,6 +2,7 @@
 * [Skills](https://github.com/Cineic/TTB/wiki/Skills)
 * [Actions](https://github.com/Cineic/TTB/wiki/Actions)
 * [Critical Effects](https://github.com/Cineic/TTB/wiki/Critical-Effects)
+* [Conditions](https://github.com/Cineic/TTB/wiki/Conditions)
 ## [Pursuits](https://github.com/Cineic/TTB/wiki/Pursuits)
 * [Academic](https://github.com/Cineic/TTB/wiki/Academic)
 * [Criminal](https://github.com/Cineic/TTB/wiki/Criminal)
