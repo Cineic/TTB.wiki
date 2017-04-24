@@ -6,8 +6,8 @@ Rules for the game
 ### Generic rules
 
 **Flip** can have at most +3 Cards or -3 Cards (Advantage). Flipping at most 4 cards at a time.  
-**Cheating Fate** Can't cheat Jokers.  
-**Black Joker** on attack flip means always 0 damage. No damage flip needed.  
+**Cheating Fate** Must be trained in skill. Can't be at disadvantage. Can't cheat Black Joker.
+**Black Joker** *Must always be used*, even in advantage. On attack flip means always 0 damage. No damage flip needed.  
 **Red Joker** on attack flip means always severe damage and medium critical. No damage flip needed. Flip critical.  
 
 **Armour** reduces defense by 1 for each armour point. Armour can't reduce defense to less than 0.  
