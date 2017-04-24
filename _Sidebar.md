@@ -1,4 +1,5 @@
 ## [Rules](https://github.com/Cineic/TTB/wiki/TTB-Wiki)
+* [Critical Effects](https://github.com/Cineic/TTB/wiki/Critical-Effects)
 ## [Pursuits](https://github.com/Cineic/TTB/wiki/Pursuits)
 * [Academic](https://github.com/Cineic/TTB/wiki/Academic)
 * [Criminal](https://github.com/Cineic/TTB/wiki/Criminal)
