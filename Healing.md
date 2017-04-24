@@ -1,7 +1,23 @@
+## General Rules
 ### Healing Flip
 A single card is Flipped that cannot be Cheated. The character then
 heals the noted number of Wounds:  
 ![Healing Flip Values](http://i.imgur.com/utFGkgs.png)
+
+### Critical Effect Healing
+If a character is suﬀering from a Critical Eﬀect that lasts
+until all damage is healed, then there is a chance the
+eﬀect is permanent.
+
+Once the character is healed to full Wounds, the
+character must make a Resilience + Toughness Duel
+against a TN of 15. If the character fails, the Critical
+Effect becomes permanent. This is great time to
+Cheat Fate.
+
+If a character received successful surgery from a
+doctor, he may gain a bonus equal to the Doctor's
+skill to this Duel.
 
 ## Natural Healing
 One Healing Flip each day if he is able to sleep at least 6 hours.  
