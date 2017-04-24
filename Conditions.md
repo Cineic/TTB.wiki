@@ -52,8 +52,7 @@ A character with the Defensive condition gains + to
 its Defense Duels for each value of the condition.
 
 **Intoxicated**   
-A character with the Intoxicated condition suffers a
-- to all Willpower Duels.
+A character with the Intoxicated condition suffers a - to all Willpower Duels.
 
 **Fast**  
 A character with the Fast condition generates 1
