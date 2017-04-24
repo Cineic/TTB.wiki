@@ -3,6 +3,7 @@
 * [Actions](https://github.com/Cineic/TTB/wiki/Actions)
 * [Critical Effects](https://github.com/Cineic/TTB/wiki/Critical-Effects)
 * [Conditions](https://github.com/Cineic/TTB/wiki/Conditions)
+* [Healing](https://github.com/Cineic/TTB/wiki/Healing)
 ## [Pursuits](https://github.com/Cineic/TTB/wiki/Pursuits)
 * [Academic](https://github.com/Cineic/TTB/wiki/Academic)
 * [Criminal](https://github.com/Cineic/TTB/wiki/Criminal)
