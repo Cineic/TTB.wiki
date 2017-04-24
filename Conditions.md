@@ -121,7 +121,7 @@ which may not be prevented. If a character is reduced
 to 0 or fewer wounds by the Suffocating condition he
 does not generate a Critical Effect and dies instead.
 
-**Reactivate**   
+## Reactivate
 A character with the Reactivate condition can act one
 additional time during this turn, as if it had not already
 taken its turn. At the end of the round, any character
@@ -133,7 +133,7 @@ Paralyzed and Reactivate cancel each other, removing
 both from the character if both are present at the
 same time.
 
-**Slow**  
+## Slow
 A character with the Slow condition generates 1 less
 general AP. The Slow effect is removed at the end of
 a character's turn.  
@@ -142,7 +142,7 @@ Fast and Slow cancel each other out, remove both
 from the character if both are present at the same
 time.  
 
-**Useless Limb**  
+## Useless Limb
 Sometimes a limb is rendered useless, either temporarily or
 permanently. When this happens to an arm, the character
 suffers -- to any Action that would normally require
