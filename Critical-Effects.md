@@ -8,7 +8,7 @@
 ### Jokers
 
 **Red Joker:** Nothing happens. Critical effect ignored. (Damage still dealt)  
-**Black Joker:** Highest value on the table. (Means that you'll re-flip Weak and Moderate criticals, Obliterated on Severe)
+**Black Joker:** Highest value on the table. (Means that you'll re-flip Weak and Moderate criticals)
 
 ### Weak Effects
 ![Weak Critical Effects Table](http://i.imgur.com/gfdHg66.png)
