@@ -1,4 +1,5 @@
 ## [Rules](https://github.com/Cineic/TTB/wiki/TTB-Wiki)
+* [Fate Modifiers](https://github.com/Cineic/TTB/wiki/Fate-Modifiers)
 * [Critical Effects](https://github.com/Cineic/TTB/wiki/Critical-Effects)
 ## [Pursuits](https://github.com/Cineic/TTB/wiki/Pursuits)
 * [Academic](https://github.com/Cineic/TTB/wiki/Academic)
