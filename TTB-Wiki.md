@@ -10,7 +10,7 @@ Rules for the game
 **Black Joker** *Must always be used*, even in advantage. On attack flip means always 0 damage. No damage flip needed.  
 **Red Joker** on attack flip means always severe damage and medium critical. No damage flip needed. Flip critical.  
 
-**Armour** reduces defense by 1 for each armour point. Armour can't reduce defense to less than 0.  
+**Armour** reduces defense by 1 for each armour point. Armour can't reduce damage to less than 1. Armour can't reduce defense to less than 0.  
 **Shooting into engagement** Before determining anything, flip a card for each person engaged. Highest card determines the target. Then discard and flip attack against target's defense.
 
 **Target Number** (TN) is important for calculating margins of success. Players can always ask to know target number or their margins of success after they commit to action.  
